@@ -1,0 +1,42 @@
+{
+  "gravenotes.list.header": "GraveNotes - last %s deaths",
+  "gravenotes.list.empty": "You have no recorded deaths yet.",
+  "gravenotes.announce.title": "You died. GraveNotes saved death #%s:",
+
+  "gravenotes.button.beam": "Beam",
+  "gravenotes.button.beam.tip": "Light a beam over the death spot for %s seconds",
+  "gravenotes.button.items": "Items",
+  "gravenotes.button.items.tip": "Show what was in your inventory",
+  "gravenotes.button.copy": "Copy",
+  "gravenotes.button.copy.tip": "Copy the coordinates to the clipboard",
+
+  "gravenotes.dim.overworld": "Overworld",
+  "gravenotes.dim.the_nether": "Nether",
+  "gravenotes.dim.the_end": "The End",
+
+  "gravenotes.tip.cause": "Cause: %s",
+  "gravenotes.tip.items": "Items lost: %s stacks",
+  "gravenotes.tip.keepinventory": "Inventory was kept (keepInventory)",
+  "gravenotes.tip.void": "Died in the void - the items are gone",
+  "gravenotes.tip.click": "Click to light a beam",
+
+  "gravenotes.view.header": "Death #%s - inventory before dying",
+  "gravenotes.view.keepinventory": "keepInventory was on - nothing was lost.",
+  "gravenotes.view.void": "You died in the void - dropped items are destroyed.",
+  "gravenotes.view.noitems": "No items recorded (the inventory was empty or item logging is off).",
+  "gravenotes.view.total": "Total: %s stacks",
+
+  "gravenotes.slot.hotbar": "Hotbar",
+  "gravenotes.slot.inventory": "Inventory",
+  "gravenotes.slot.armor": "Armor",
+  "gravenotes.slot.offhand": "Offhand",
+
+  "gravenotes.beam.started": "Beam lit for %s seconds at %s (%s).",
+  "gravenotes.beam.other_dim": "That spot is in another dimension - the beam will show up once you are there.",
+  "gravenotes.beam.stopped": "Beams removed.",
+  "gravenotes.beam.noclient": "GraveNotes must be installed on your client to see the beam.",
+
+  "gravenotes.error.notfound": "Death #%s not found.",
+  "gravenotes.clear.confirm": "This will erase %s records. Run /deaths clear confirm to proceed.",
+  "gravenotes.clear.done": "Deleted %s records."
+}

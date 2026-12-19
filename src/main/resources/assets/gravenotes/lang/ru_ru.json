@@ -1,0 +1,42 @@
+{
+  "gravenotes.list.header": "GraveNotes - последние смерти: %s",
+  "gravenotes.list.empty": "Смертей пока не записано.",
+  "gravenotes.announce.title": "Вы погибли. GraveNotes сохранил смерть №%s:",
+
+  "gravenotes.button.beam": "Луч",
+  "gravenotes.button.beam.tip": "Зажечь луч над местом смерти на %s сек.",
+  "gravenotes.button.items": "Вещи",
+  "gravenotes.button.items.tip": "Показать, что лежало в инвентаре",
+  "gravenotes.button.copy": "Копия",
+  "gravenotes.button.copy.tip": "Скопировать координаты в буфер обмена",
+
+  "gravenotes.dim.overworld": "Верхний мир",
+  "gravenotes.dim.the_nether": "Незер",
+  "gravenotes.dim.the_end": "Энд",
+
+  "gravenotes.tip.cause": "Причина: %s",
+  "gravenotes.tip.items": "Потеряно предметов: %s стаков",
+  "gravenotes.tip.keepinventory": "Инвентарь сохранён (keepInventory)",
+  "gravenotes.tip.void": "Смерть в бездне - вещи уничтожены",
+  "gravenotes.tip.click": "Нажмите, чтобы зажечь луч",
+
+  "gravenotes.view.header": "Смерть №%s - инвентарь перед гибелью",
+  "gravenotes.view.keepinventory": "Был включён keepInventory - ничего не потеряно.",
+  "gravenotes.view.void": "Вы погибли в бездне - выпавшие вещи уничтожены.",
+  "gravenotes.view.noitems": "Предметы не записаны (инвентарь был пуст или запись вещей отключена).",
+  "gravenotes.view.total": "Всего: %s стаков",
+
+  "gravenotes.slot.hotbar": "Хотбар",
+  "gravenotes.slot.inventory": "Инвентарь",
+  "gravenotes.slot.armor": "Броня",
+  "gravenotes.slot.offhand": "Вторая рука",
+
+  "gravenotes.beam.started": "Луч зажжён на %s сек. в точке %s (%s).",
+  "gravenotes.beam.other_dim": "Это место в другом измерении - луч появится, когда вы туда попадёте.",
+  "gravenotes.beam.stopped": "Лучи убраны.",
+  "gravenotes.beam.noclient": "Чтобы видеть луч, GraveNotes должен быть установлен на вашем клиенте.",
+
+  "gravenotes.error.notfound": "Смерть №%s не найдена.",
+  "gravenotes.clear.confirm": "Будет удалено записей: %s. Для подтверждения выполните /deaths clear confirm.",
+  "gravenotes.clear.done": "Удалено записей: %s."
+}
